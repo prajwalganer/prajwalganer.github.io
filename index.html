@@ -1,287 +1,149 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Tae-1</title>
-    <!--Fontaweom Link-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" >
-
-    <!----CSS link----->
-   <style type="text/css">
-     @import url('https://fonts.googleapis.com/css?family=Raleway&display=swap');
-
-:root {
-    --success-color:#2ecc71;
-    --error-color:#e74c3c;
-    background-image: url(image/bg2.jpg);
-}
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-      background-image: url(https://wallpapercave.com/wp/Z9sC0J6.jpg) ;
-      image-orientation: 20%;
-    background-color:#f9fafb;
-    font-family: 'Raleway', sans-serif;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0;
-    min-height: 100vh;
-    color: whitesmoke;
-}
-
-.container {
-    
-    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
-    border-radius: 5px;
-    width: 400px;
-
-}
-
-h2 {
-    text-align: center;
-    margin: 0 0 20px;
-}
-h3{
-  color: black;
-  font-weight: bolder;
-}
-
-h4{
-  color: black;
-  font-size: 20px;
-  font-weight: bolder;
-}
-
-.form {
-    padding: 30px 40px;
-}
-
-.form-control {
-    margin-bottom: 10px;
-    padding-bottom: 20px;
-    position: relative;
-}
-
-.form-control label {
-    display: block;
-    color: rgb(119, 119, 119);
-    margin-bottom: 10px;
-    color: whitesmoke;
-}
-
-.form-control input {
-    border: 2px solid #f0f0f0;
-    border-radius: 4px;
-    display: block;
-    width: 100%;
-    padding: 10px;
-    font-size: 14px;
-}
-
-.form-control input:focus {
-    outline: 0;
-    color:#777;
-}
-
-.form-control.success input {
-    border-color:var(--success-color);
-}
-
-.form-control.error input {
-    border-color:var(--error-color);
-}
-
-.form-control small {
-    color: var(--error-color);
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    visibility: hidden;
-}
-
-.form-control.error small {
-    visibility: visible;
-}
-
-.form button {
-    cursor: pointer;
-    background-color: #32BBFF;
-    border: 2px solid #32BBFF;
-    display: block;
-    padding: 10px;
-    width: 100%;
-    font-size: 14px;
-    border-radius: 4px;
-    color:#fff;
-    transition: all 1s ease-in-out;
-}
-
-.form button:hover {
-    background-color: transparent;
-    border: 2px solid aquamarine;
-    color: aquamarine;
-    transition: all 1s ease-in-out;
-}
-
-.form button:focus {
-    outline: none;
-
-}
-   </style>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8edf0"><link rel="icon" href="sakshi/flower.svg" type="image/svg+xml">
+  <meta name="description" content="A little birthday garden of memories for Sakshi — a friendship since 2008.">
+  <meta name="robots" content="noindex,nofollow">
+  <title>A Garden of Memories — For Sakshi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#fffaf7;--blush:#f6e4e8;--rose:#b96f83;--rose-deep:#874f62;--wine:#563b43;--sage:#8a9c82;--gold:#c49c62;--ink:#4c3d40;--muted:#8b777b;--line:#ead9d9;--shadow:0 24px 70px rgba(117,75,87,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;overflow-x:hidden}button{font:inherit}a{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #c68da0;outline-offset:3px}
+    .page-bg{position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 7% 10%,rgba(240,205,214,.46),transparent 29%),radial-gradient(ellipse at 92% 82%,rgba(220,229,211,.42),transparent 27%),linear-gradient(135deg,#fffaf7,#fcf4f1 48%,#fbf7f0)}
+    .grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.14;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E")}
+    .topbar{width:min(1180px,calc(100% - 48px));margin:0 auto;padding:24px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.brand-mark{width:38px;height:38px;border:1px solid #d9b7bd;border-radius:50%;display:grid;place-items:center;color:var(--rose-deep);font-family:'Cormorant Garamond',serif;font-size:23px;font-style:italic}.brand-text{font-family:'Cormorant Garamond',serif;font-size:20px;letter-spacing:.04em;color:#77545e}.brand small{display:block;font:10px 'DM Sans',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#a38a8d;margin-top:1px}.progress-wrap{display:flex;align-items:center;gap:9px;color:#a38a8d;font-size:11px;letter-spacing:.14em;text-transform:uppercase}.progress-dots{display:flex;gap:6px}.progress-dots span{width:6px;height:6px;border-radius:50%;background:#e5ced2;transition:.3s}.progress-dots span.active{width:22px;border-radius:9px;background:var(--rose)}
+    .chapter{display:none;min-height:calc(100svh - 80px);padding:30px 24px 112px;animation:chapterIn .75s cubic-bezier(.2,.75,.25,1) both}.chapter.active{display:block}@keyframes chapterIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+    .wrap{width:min(1120px,100%);margin:0 auto}.eyebrow{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--rose);font-size:10px;letter-spacing:.24em;text-transform:uppercase;font-weight:700}.eyebrow:before,.eyebrow:after{content:"";width:35px;height:1px;background:#d9b7bd}.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-.035em}.script{font-family:'Parisienne','Brush Script MT',cursive;font-weight:400}.display{font-size:clamp(58px,8.7vw,112px);line-height:.83;color:#714b57;margin:22px 0 10px}.display em{font-style:normal;color:#bb7e8d}.subtitle{font-size:14px;line-height:1.9;color:var(--muted);max-width:460px;margin:20px auto 0}.ornament{display:flex;justify-content:center;align-items:center;gap:12px;color:#c795a3;margin:22px 0}.ornament:before,.ornament:after{content:"";width:48px;height:1px;background:#e4cbd0}.ornament span{font-size:17px}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px;margin-top:22px}.hero-copy{text-align:center;padding:20px 10px 30px}.hero-photo-shell{position:relative;max-width:435px;margin:0 auto}.hero-photo-frame{padding:12px;background:rgba(255,255,255,.75);border:1px solid #ecd9dc;border-radius:220px 220px 20px 20px;box-shadow:var(--shadow);transform:rotate(1.5deg)}.hero-photo{width:100%;height:550px;object-fit:cover;object-position:center 30%;display:block;border-radius:210px 210px 12px 12px}.photo-caption{position:absolute;right:-22px;bottom:28px;background:#fffaf5;border:1px solid #ead7d6;padding:13px 19px;box-shadow:0 12px 32px #79545b1a;transform:rotate(-4deg);font:20px 'Parisienne',cursive;color:#9a6473}.side-flower{position:absolute;width:125px;opacity:.9;filter:drop-shadow(0 8px 12px #b68d9424)}.side-flower.one{left:-52px;top:58px;transform:rotate(-18deg)}.side-flower.two{right:-52px;bottom:86px;transform:rotate(18deg)}.micro-note{margin:23px auto 0;border-top:1px solid #ead8d9;border-bottom:1px solid #ead8d9;padding:12px 4px;max-width:350px;color:#9b8589;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+    .btn{border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(120deg,#b9798a,#965d70);color:#fff;box-shadow:0 12px 25px #9e64721f;cursor:pointer;display:inline-flex;gap:12px;align-items:center;justify-content:center;transition:transform .25s,box-shadow .25s,filter .25s;text-decoration:none;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.btn:hover{transform:translateY(-3px);box-shadow:0 16px 30px #9e647238;filter:saturate(1.08)}.btn:active{transform:translateY(0)}.btn.secondary{background:rgba(255,255,255,.65);color:var(--rose-deep);border:1px solid #d9b6bf;box-shadow:none}.btn .arrow{font-size:17px;line-height:0}.hero-action{margin-top:25px}.reveal-note{display:none;max-width:485px;margin:27px auto 0;padding:25px 28px;border:1px solid #e9d1d6;background:rgba(255,255,255,.72);border-radius:4px 28px 4px 28px;box-shadow:0 14px 40px #8c566012;animation:letterReveal .85s cubic-bezier(.17,.67,.25,1) both}.reveal-note.show{display:block}@keyframes letterReveal{from{opacity:0;transform:translateY(16px) scale(.98);clip-path:inset(0 0 100% 0)}to{opacity:1;transform:none;clip-path:inset(0 0 0 0)}}.reveal-note p{font:24px/1.35 'Cormorant Garamond',Georgia,serif;color:#74515c;margin:0}.reveal-note small{display:block;margin-top:12px;color:#a2848c;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+    .chapter-heading{text-align:center;margin:4px auto 35px}.chapter-heading h2{font-size:clamp(45px,6vw,74px);line-height:.95;margin:15px 0;color:#744e59}.chapter-heading p{margin:14px auto 0;max-width:560px;color:var(--muted);font-size:13px;line-height:1.8}
+    .letter-layout{display:grid;grid-template-columns:.7fr 1.3fr;gap:34px;align-items:center;max-width:990px;margin:0 auto}.letter-aside{position:relative;min-height:430px;display:flex;align-items:center;justify-content:center}.letter-aside img{width:100%;max-width:310px;height:420px;object-fit:cover;object-position:center 25%;border:9px solid #fff;box-shadow:var(--shadow);transform:rotate(-3deg)}.letter-stamp{position:absolute;bottom:28px;right:0;border-radius:50%;width:105px;height:105px;background:#f0dce1;border:1px solid #dcbcc5;color:#996575;display:grid;place-items:center;text-align:center;font:22px/1.05 'Parisienne',cursive;transform:rotate(9deg);box-shadow:0 9px 20px #87596818}.letter-card{background:rgba(255,255,255,.72);border:1px solid #ead7d8;box-shadow:var(--shadow);padding:clamp(25px,4vw,48px);position:relative}.letter-card:before{content:"";position:absolute;inset:8px;border:1px solid #f0e2e0;pointer-events:none}.letter-card .salutation{font:34px 'Parisienne',cursive;color:#ae7180;margin-bottom:12px}.letter-card p{font-size:13px;line-height:2.05;color:#705e61;margin:0 0 13px}.letter-card .signature{font:28px 'Parisienne',cursive;color:#a66a7b;text-align:right;margin:22px 0 0}
+    .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:36px 0 35px}.memory-card{background:rgba(255,255,255,.7);border:1px solid #ead9d9;padding:23px 22px;position:relative;min-height:178px}.memory-card .number{font:italic 32px 'Cormorant Garamond',serif;color:#cb9eaa}.memory-card h3{font:24px 'Cormorant Garamond',serif;font-weight:600;margin:5px 0 8px;color:#76515b}.memory-card p{font-size:12px;line-height:1.8;color:#887579;margin:0}.memory-card:after{content:"✿";position:absolute;right:17px;top:16px;color:#d4adb7;font-size:18px}
+    .gallery{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:95px;gap:14px}.photo-card{position:relative;margin:0;background:#fff;border:1px solid #e8d9d9;padding:8px 8px 35px;box-shadow:0 10px 28px #845f6414;transition:transform .35s,box-shadow .35s;overflow:hidden}.photo-card:hover{transform:translateY(-5px) rotate(0deg)!important;box-shadow:0 18px 35px #845f6425;z-index:2}.photo-card img{width:100%;height:100%;object-fit:cover;display:block}.photo-card figcaption{position:absolute;left:8px;right:8px;bottom:8px;text-align:center;font:20px 'Parisienne',cursive;color:#8e6370;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.photo-card.one{grid-column:span 4;grid-row:span 4;transform:rotate(-1.5deg)}.photo-card.two{grid-column:span 4;grid-row:span 3;transform:rotate(1.2deg)}.photo-card.three{grid-column:span 4;grid-row:span 4;transform:rotate(1.5deg)}.photo-card.four{grid-column:span 4;grid-row:span 3;transform:rotate(-1deg)}.photo-card.five{grid-column:span 4;grid-row:span 3;transform:rotate(1deg)}.photo-card.six{grid-column:span 4;grid-row:span 3;transform:rotate(-1.3deg)}.photo-card.seven{grid-column:span 4;grid-row:span 3;transform:rotate(.8deg)}.photo-card.tall img{object-position:center 25%}.gallery-note{text-align:center;font:22px 'Parisienne',cursive;color:#a97784;margin:26px 0 5px}
+    .final-card{max-width:870px;margin:0 auto;text-align:center;position:relative;padding:50px 36px 42px;background:rgba(255,255,255,.69);border:1px solid #e9d7d8;box-shadow:var(--shadow);overflow:hidden}.final-card:before,.final-card:after{content:"✿";position:absolute;font-size:140px;color:#f3e5e5;opacity:.7;line-height:1}.final-card:before{top:-38px;left:-26px;transform:rotate(-28deg)}.final-card:after{bottom:-45px;right:-17px;transform:rotate(28deg)}.final-card>*{position:relative;z-index:1}.final-card h2{font:clamp(48px,7vw,76px)/.95 'Cormorant Garamond',serif;color:#79515e;margin:13px 0}.final-card p{max-width:580px;margin:17px auto;color:#7e696e;font-size:13px;line-height:2}.boss-line{display:inline-block;margin:9px auto 23px;padding:12px 20px;border-radius:999px;background:#f4e6e9;color:#9a6474;font:23px 'Parisienne',cursive;transform:rotate(-1deg)}.closing-sign{font:29px 'Parisienne',cursive;color:#af7182;margin:22px 0 25px}
+    .nav-row{display:flex;justify-content:center;gap:12px;align-items:center;margin:38px auto 0}.nav-row .btn{min-width:175px}.back-link{border:0;background:none;color:#a2838b;font-size:11px;cursor:pointer;padding:10px 16px}
+    .audio-dock{position:fixed;z-index:20;right:22px;bottom:18px;display:flex;align-items:center;gap:10px;padding:9px 12px 9px 9px;background:rgba(255,250,247,.92);border:1px solid #e6d2d6;box-shadow:0 10px 28px #8056611a;border-radius:999px;backdrop-filter:blur(16px)}.audio-toggle{width:37px;height:37px;border-radius:50%;border:0;background:#b77a8a;color:white;display:grid;place-items:center;cursor:pointer}.audio-meta{font-size:10px;color:#8b7078;letter-spacing:.07em}.audio-meta strong{display:block;font-size:11px;color:#76545e;font-weight:600}.volume{width:65px;accent-color:#b77a8a;height:4px}
+    .footer{text-align:center;color:#a58d91;font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin:36px auto 0}.footer span{color:#c58b9b}
+    .petal{position:fixed;top:-30px;z-index:10;pointer-events:none;color:#d7a0af;opacity:.55;animation:fall linear infinite;font-size:17px}@keyframes fall{0%{transform:translate3d(0,-5vh,0) rotate(0deg);opacity:0}12%{opacity:.6}90%{opacity:.45}100%{transform:translate3d(90px,110vh,0) rotate(320deg);opacity:0}}
+    .flower-svg{width:100%;height:auto}.mobile-photo-note{display:none}
+    @media(max-width:760px){.topbar{width:calc(100% - 30px);padding:17px 0}.brand-text{font-size:18px}.progress-wrap{font-size:9px}.chapter{padding:20px 17px 112px}.hero-grid{grid-template-columns:1fr;gap:18px;margin-top:0}.hero-copy{padding:14px 0 0;order:1}.hero-photo-shell{order:2;max-width:310px}.hero-photo{height:390px}.display{font-size:clamp(58px,15vw,82px)}.subtitle{font-size:13px}.side-flower{width:88px}.side-flower.one{left:-30px;top:42px}.side-flower.two{right:-34px;bottom:65px}.letter-layout{grid-template-columns:1fr;gap:22px}.letter-aside{min-height:270px}.letter-aside img{height:290px;max-width:220px}.letter-stamp{right:calc(50% - 125px);bottom:5px;width:82px;height:82px;font-size:18px}.letter-card p{font-size:12px}.timeline{grid-template-columns:1fr;gap:10px}.memory-card{min-height:auto}.gallery{grid-template-columns:repeat(6,1fr);grid-auto-rows:70px;gap:9px}.photo-card{padding:5px 5px 28px}.photo-card figcaption{font-size:16px;left:5px;right:5px;bottom:5px}.photo-card.one{grid-column:span 3;grid-row:span 4}.photo-card.two{grid-column:span 3;grid-row:span 3}.photo-card.three{grid-column:span 3;grid-row:span 4}.photo-card.four{grid-column:span 3;grid-row:span 3}.photo-card.five{grid-column:span 3;grid-row:span 3}.photo-card.six{grid-column:span 3;grid-row:span 3}.photo-card.seven{grid-column:span 6;grid-row:span 3}.final-card{padding:43px 20px 32px}.final-card:before,.final-card:after{font-size:90px}.nav-row{flex-wrap:wrap;margin-top:28px}.nav-row .btn{min-width:0;flex:1}.audio-dock{right:12px;bottom:12px;gap:8px}.volume{width:48px}.footer{font-size:9px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  </style>
 </head>
 <body>
+  <div class="page-bg"></div><div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#welcome" aria-label="A Garden of Memories home" onclick="goTo(0);return false"><span class="brand-mark">S</span><span class="brand-text">A Garden of Memories<small>for Sakshi · since 2008</small></span></a>
+    <div class="progress-wrap"><span id="progressText">01 / 04</span><span class="progress-dots" aria-label="Chapter progress"><span class="active"></span><span></span><span></span><span></span></span></div>
+  </header>
 
-
-   <div class="container">
-      <form id="form" class="form">
-          <h2>Registeration Form</h2>
-          <div class="form-control">
-              <label for="username">Username</label>
-              <input type="text" id="username" placeholder="Enter username">
-              <small>Error message</small>
+  <main>
+    <section class="chapter active" id="welcome" aria-labelledby="welcome-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">A little birthday surprise</div>
+          <h1 class="serif display" id="welcome-title">A garden<br>of <em>memories</em></h1>
+          <div class="ornament"><span>✿</span></div>
+          <p class="script" style="font-size:clamp(35px,5vw,52px);color:#a66c7b;margin:0">For Sakshi</p>
+          <p class="subtitle">A small corner of the internet, filled with flowers, a few favourite moments, and a friendship that has been around since 2008.</p>
+          <div class="micro-note">Class 1 · 2008 · and all the years in between</div>
+          <div class="hero-action"><button class="btn" id="openSurprise"><span>Open your surprise</span><span class="arrow">✧</span></button></div>
+          <div class="reveal-note" id="revealNote" aria-live="polite">
+            <p>Happy Birthday, Sakshi! I hope today brings you as many smiles as you have given the people around you. 🌷</p>
+            <small>Made with friendship, memories &amp; a little bit of effort</small>
+            <div style="margin-top:19px"><button class="btn secondary" onclick="goTo(1)">Step inside <span class="arrow">→</span></button></div>
           </div>
-
-          <div class="form-control">
-              <label for="email">Email</label>
-              <input type="text" id="email" placeholder="Enter your email address">
-              <small>Error message</small>
-          </div>
-
-          <div class="form-control">
-              <label for="password">Password</label>
-              <input type="password" id="password" placeholder="Enter password">
-              <small>Error message</small>
-          </div>
-
-          <div class="form-control">
-              <label for="password2">Confirm Password</label>
-              <input type="password" id="password2" placeholder="Enter password again">
-              <small>Error message</small>
-          </div>
-          <div class="form-control">
-            <label for="number">Mobile Number</label>
-            <input type="number" id="number" placeholder="enter your mobile number">
-            <small>Error message</small>
         </div>
+        <div class="hero-photo-shell">
+          <svg class="side-flower one" viewBox="0 0 160 160" aria-hidden="true"><g fill="#d89eac" opacity=".9"><ellipse cx="80" cy="38" rx="17" ry="29"/><ellipse cx="80" cy="122" rx="17" ry="29"/><ellipse cx="38" cy="80" rx="29" ry="17"/><ellipse cx="122" cy="80" rx="29" ry="17"/><ellipse cx="50" cy="50" rx="17" ry="29" transform="rotate(-45 50 50)"/><ellipse cx="110" cy="50" rx="17" ry="29" transform="rotate(45 110 50)"/><ellipse cx="50" cy="110" rx="17" ry="29" transform="rotate(45 50 110)"/><ellipse cx="110" cy="110" rx="17" ry="29" transform="rotate(-45 110 110)"/></g><circle cx="80" cy="80" r="19" fill="#d5ad6e"/></svg>
+          <svg class="side-flower two" viewBox="0 0 160 160" aria-hidden="true"><g fill="#e6c1c9"><ellipse cx="80" cy="38" rx="18" ry="31"/><ellipse cx="80" cy="122" rx="18" ry="31"/><ellipse cx="38" cy="80" rx="31" ry="18"/><ellipse cx="122" cy="80" rx="31" ry="18"/><ellipse cx="50" cy="50" rx="18" ry="31" transform="rotate(-45 50 50)"/><ellipse cx="110" cy="50" rx="18" ry="31" transform="rotate(45 110 50)"/><ellipse cx="50" cy="110" rx="18" ry="31" transform="rotate(45 50 110)"/><ellipse cx="110" cy="110" rx="18" ry="31" transform="rotate(-45 110 110)"/></g><circle cx="80" cy="80" r="18" fill="#d7b67d"/></svg>
+          <div class="hero-photo-frame"><img class="hero-photo" src="sakshi/assets/photos/sakshi-portrait-1.webp" alt="Sakshi smiling in a navy-blue outfit"></div>
+          <div class="photo-caption">A little sunshine ✿</div>
+        </div>
+      </div>
+      <div class="footer">Turn the page · <span>the flowers are waiting</span></div>
+    </section>
 
-          <button>Submit</button>
-          <br><br>
-          <h3>DESIGNED BY:- PRAJWAL GANER</h3>
-          <h4>MECH(ME21D021)</h4>
+    <section class="chapter" id="letter" aria-labelledby="letter-title">
+      <div class="wrap">
+        <div class="chapter-heading"><div class="eyebrow">A few words, from me</div><h2 class="serif" id="letter-title">A letter for you</h2><p>Not a perfect speech. Just a few things I wanted you to know.</p></div>
+        <div class="letter-layout">
+          <div class="letter-aside"><img src="sakshi/assets/photos/sakshi-portrait-2.webp" alt="Sakshi smiling in a navy-blue outfit"><div class="letter-stamp">with<br>good wishes</div></div>
+          <article class="letter-card">
+            <div class="salutation">Hey Sakshi,</div>
+            <p>First of all, happiest birthday! Aplyala ekmekanna olakhun kiti varsha zali bagh — 2008 pasun, Class 1 pasun. Evdha time kasa nighun gela kalalach nahi. It's really nice that we still share this old connection.</p>
+            <p>Tujhyatli ek goshta mala khup avadte: tu friendships la importance detes. Tu lokanchi kalji ghetes, chotya-chotya goshti lakshat thevtes ani aaplya lokansathi genuinely efforts ghetes.</p>
+            <p>Ho, tu thodi emotional aahes ani kahi goshti manala lavun ghetes. Pan saglya goshti ekटine manaat thevu nakos. Dusryanchi kalji ghetes, tashich swatachihi kalji ghet ja. You deserve good days, peace of mind and people who understand you.</p>
+            <p>And honestly, tujhya sobat Pune madhye jo time spend kela, to kharach khup enjoy kela. Aplya gappa, ekatra firna ani te chotey-chotey moments — saglach khup chhan hota. I genuinely enjoyed your company, and I hope we make many more fun memories.</p>
+            <p>Bas, evdhach. Keep being your kind, caring and slightly overthinking self. Thoda chill pan raha! 😂</p>
+            <div class="signature">Your friend, Prajwal</div>
+          </article>
+        </div>
+        <div class="nav-row"><button class="back-link" onclick="goTo(0)">← Back</button><button class="btn" onclick="goTo(2)">Next: our memories <span class="arrow">→</span></button></div>
+      </div>
+    </section>
 
-      </form>
+    <section class="chapter" id="memories" aria-labelledby="memories-title">
+      <div class="wrap">
+        <div class="chapter-heading"><div class="eyebrow">Little moments, big smiles</div><h2 class="serif" id="memories-title">Our memory lane</h2><p>Some moments don't need a big occasion. They become special simply because they happened with good people.</p></div>
+        <div class="timeline">
+          <article class="memory-card"><div class="number">01</div><h3>Since 2008</h3><p>Class 1 pasun olakh. So many years later, and still another birthday to wish you for. That's a pretty lovely little full circle.</p></article>
+          <article class="memory-card"><div class="number">02</div><h3>Pune days</h3><p>Tujhya sobat spend kelela time, gappa, ekatra firna — those simple moments were genuinely fun. More such plans, please!</p></article>
+          <article class="memory-card"><div class="number">03</div><h3>The navigator award</h3><p>Pune madhye routes babat tujhya confidence la full marks. And yes, the height jokes are never going out of fashion. 😂</p></article>
+        </div>
+        <div class="gallery" aria-label="Sakshi and friends photo gallery">
+          <figure class="photo-card one tall"><img loading="lazy" src="sakshi/assets/photos/sakshi-portrait-1.webp" alt="Sakshi in a navy-blue traditional outfit"><figcaption>A favourite frame</figcaption></figure>
+          <figure class="photo-card two tall"><img loading="lazy" src="sakshi/assets/photos/sakshi-portrait-2.webp" alt="Sakshi smiling in her navy-blue outfit"><figcaption>That smile ✿</figcaption></figure>
+          <figure class="photo-card three tall"><img loading="lazy" src="sakshi/assets/photos/sakshi-portrait-3.webp" alt="Sakshi looking back and smiling"><figcaption>Little moments</figcaption></figure>
+          <figure class="photo-card four tall"><img loading="lazy" src="sakshi/assets/photos/together.webp" alt="Prajwal and Sakshi posing together"><figcaption>One for the album</figcaption></figure>
+          <figure class="photo-card five"><img loading="lazy" src="sakshi/assets/photos/friends-evening.webp" alt="A group of friends together in the evening"><figcaption>Good company</figcaption></figure>
+          <figure class="photo-card six"><img loading="lazy" src="sakshi/assets/photos/outing.webp" alt="Friends enjoying an outing in the water"><figcaption>Out and about</figcaption></figure>
+          <figure class="photo-card seven"><img loading="lazy" src="sakshi/assets/photos/group-selfie.webp" alt="A cheerful group selfie with friends"><figcaption>All the smiles</figcaption></figure>
+        </div>
+        <p class="gallery-note">A few snapshots from a much bigger story…</p>
+        <div class="nav-row"><button class="back-link" onclick="goTo(1)">← Back</button><button class="btn" onclick="goTo(3)">One last thing <span class="arrow">→</span></button></div>
+      </div>
+    </section>
+
+    <section class="chapter" id="final" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="chapter-heading"><div class="eyebrow">Before you go</div><h2 class="serif" id="final-title">A little wish for you</h2><p>One more thing, because a birthday deserves a proper ending.</p></div>
+        <div class="final-card">
+          <div class="script" style="font-size:35px;color:#b77b8a">Dear Sakshi</div>
+          <h2>Keep blooming,<br><em style="color:#b77b8a;font-style:italic">keep smiling.</em></h2>
+          <p>I hope this year brings you lots of happiness, good health, new places to explore, silly laughter and people who make you feel appreciated. Tujhya saglya wishes purna hovyat, and please remember to be kind to yourself too.</p>
+          <div class="boss-line">Height ne ajunhi majhyapeksha short aahes… but boss matra tuच! 😂</div>
+          <p>Jokes apart, I'm genuinely glad ki tu majhi friend aahes. Have the happiest birthday, and keep that lovely smile coming.</p>
+          <div class="closing-sign">— Prajwal ❤️</div>
+          <a class="btn" href="sakshi/video.html">Here's something for you <span class="arrow">✧</span></a>
+        </div>
+        <div class="nav-row"><button class="back-link" onclick="goTo(2)">← Back to memories</button></div>
+      </div>
+      <div class="footer">Made with friendship, flowers &amp; a little effort <span>✿</span></div>
+    </section>
+  </main>
+
+  <div class="audio-dock" role="group" aria-label="Background music controls">
+    <button class="audio-toggle" id="musicToggle" aria-label="Play background music" title="Play background music">▶</button>
+    <div class="audio-meta"><strong id="musicLabel">A soft little soundtrack</strong><span id="musicStatus">Music is paused</span></div>
+    <input class="volume" id="volume" type="range" min="0" max="1" step="0.05" value="0.13" aria-label="Music volume">
   </div>
-
- <!----Js CDN Link---->
- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
- <!---Custom File Link--->
-<script type="text/javascript">
-  const form = document.getElementById('form');
-const username = document.getElementById('username');
-const email = document.getElementById('email');
-const password = document.getElementById('password');
-const password2 = document.getElementById('password2');
-const number = document.getElementById('number');
-//show input error message
-
-function showError(input,message){
-    const formControl = input.parentElement;
-    formControl.className = 'form-control error';
-    const small = formControl.querySelector('small');
-    small.innerText = message;
-}
-
-//show input success message
-
-function showSuccess(input){
-    const formControl = input.parentElement;
-    formControl.className = 'form-control success';
-}
-
-// check require field
-
-function checkRequire(inputArr){
-    inputArr.forEach(function(input){
-       if(input.value.trim() === ''){
-        showError(input, `${getFieldName(input)} is Require`);
-       }
-       else {
-           showSuccess(input);
-       }
-    });
-
-}
-
-// Get FieldName
-
-function getFieldName(input){
-    return input.id.charAt(0).toUpperCase() + input.id.slice(1);
-}
-
-// check email validation
-
-function checkEmail(input){
-    const re = /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
-
-    if(re.test(input.value.trim())){
-        showSuccess(input);
-    }
-    else {
-        showError(input, 'Email is not valid');
-    }
-}
-
-// check input length
-
-function checkLength(input, min, max){
-    if(input.value.length < min){
-        showError(input, `${getFieldName(input)} must be at least ${min} characters` );
-    }else if(input.value.length > max) {
-        showError(input, `${getFieldName(input)} must be less than  ${mix} characters` );
-    }
-    else {
-        showSuccess(input);
-    }
-}
-
-//check password match
-
-function checkPasswordMatch(input1, input2){
-    if(input1.value !== input2.value){
-        showError(input2, 'Password do no match');
-    }
-}
-//check mobile number
-function validatePhoneNumber(input_str) {
-  var re = /^\(?(\d{3})\)?[- ]?(\d{3})[- ]?(\d{4})$/;
-  
-  return re.test(input_str);
-}
-
-//Even eventlistener
-
-form.addEventListener('submit', function(e){
-    e.preventDefault();
-
-    checkRequire([username, email, password, password2, number]);
-    checkLength(username,4,10);
-    checkLength(password,6,25);
-    checkEmail(email);
-    checkPasswordMatch(password , password2);
-    checkmobile(number)
-
-});
-
-
-        
-
-</script>
-
+  <audio id="bgMusic" src="sakshi/assets/audio/soft-piano.mp3" preload="none" loop></audio>
+  <script>
+    const chapters=[...document.querySelectorAll('.chapter')];
+    const dots=[...document.querySelectorAll('.progress-dots span')];
+    let current=0;
+    function goTo(i){current=Math.max(0,Math.min(3,i));chapters.forEach((el,n)=>el.classList.toggle('active',n===current));dots.forEach((d,n)=>d.classList.toggle('active',n===current));document.getElementById('progressText').textContent=`0${current+1} / 04`;window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});history.replaceState(null,'','#'+chapters[current].id);}
+    document.getElementById('openSurprise').addEventListener('click',()=>{const note=document.getElementById('revealNote');note.classList.add('show');document.getElementById('openSurprise').textContent='Your surprise is open ✿';document.getElementById('openSurprise').disabled=true;note.scrollIntoView({behavior:'smooth',block:'nearest'});});
+    const audio=document.getElementById('bgMusic'),toggle=document.getElementById('musicToggle'),status=document.getElementById('musicStatus'),volume=document.getElementById('volume');audio.volume=Number(volume.value);
+    toggle.addEventListener('click',async()=>{if(audio.paused){try{await audio.play();toggle.textContent='Ⅱ';toggle.setAttribute('aria-label','Pause background music');status.textContent='Now playing softly';}catch(e){status.textContent='Tap again to play';}}else{audio.pause();toggle.textContent='▶';toggle.setAttribute('aria-label','Play background music');status.textContent='Music is paused';}});
+    volume.addEventListener('input',()=>audio.volume=Number(volume.value));audio.addEventListener('ended',()=>{toggle.textContent='▶';status.textContent='Music is paused';});
+    if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const symbols=['✿','❀','✧'];for(let i=0;i<11;i++){const p=document.createElement('span');p.className='petal';p.textContent=symbols[i%symbols.length];p.style.left=(Math.random()*100)+'vw';p.style.animationDuration=(13+Math.random()*15)+'s';p.style.animationDelay=(-Math.random()*22)+'s';p.style.fontSize=(11+Math.random()*11)+'px';document.body.appendChild(p);}}
+    if(location.hash){const n=chapters.findIndex(c=>('#'+c.id)===location.hash);if(n>=0)goTo(n);}
+  </script>
 </body>
-
 </html>
