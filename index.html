@@ -1,149 +1,1827 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8edf0"><link rel="icon" href="sakshi/flower.svg" type="image/svg+xml">
-  <meta name="description" content="A little birthday garden of memories for Sakshi — a friendship since 2008.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8f5">
+  <meta name="description" content="A little birthday scrapbook for Sakshi, filled with flowers, memories and inside jokes.">
   <meta name="robots" content="noindex,nofollow">
-  <title>A Garden of Memories — For Sakshi</title>
+
+  <title>A Little Garden of Memories | Sakshi</title>
+
+  <link rel="icon" href="sakshi/flower.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+
   <style>
-    :root{--paper:#fffaf7;--blush:#f6e4e8;--rose:#b96f83;--rose-deep:#874f62;--wine:#563b43;--sage:#8a9c82;--gold:#c49c62;--ink:#4c3d40;--muted:#8b777b;--line:#ead9d9;--shadow:0 24px 70px rgba(117,75,87,.12)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;overflow-x:hidden}button{font:inherit}a{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #c68da0;outline-offset:3px}
-    .page-bg{position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 7% 10%,rgba(240,205,214,.46),transparent 29%),radial-gradient(ellipse at 92% 82%,rgba(220,229,211,.42),transparent 27%),linear-gradient(135deg,#fffaf7,#fcf4f1 48%,#fbf7f0)}
-    .grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.14;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E")}
-    .topbar{width:min(1180px,calc(100% - 48px));margin:0 auto;padding:24px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.brand-mark{width:38px;height:38px;border:1px solid #d9b7bd;border-radius:50%;display:grid;place-items:center;color:var(--rose-deep);font-family:'Cormorant Garamond',serif;font-size:23px;font-style:italic}.brand-text{font-family:'Cormorant Garamond',serif;font-size:20px;letter-spacing:.04em;color:#77545e}.brand small{display:block;font:10px 'DM Sans',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#a38a8d;margin-top:1px}.progress-wrap{display:flex;align-items:center;gap:9px;color:#a38a8d;font-size:11px;letter-spacing:.14em;text-transform:uppercase}.progress-dots{display:flex;gap:6px}.progress-dots span{width:6px;height:6px;border-radius:50%;background:#e5ced2;transition:.3s}.progress-dots span.active{width:22px;border-radius:9px;background:var(--rose)}
-    .chapter{display:none;min-height:calc(100svh - 80px);padding:30px 24px 112px;animation:chapterIn .75s cubic-bezier(.2,.75,.25,1) both}.chapter.active{display:block}@keyframes chapterIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
-    .wrap{width:min(1120px,100%);margin:0 auto}.eyebrow{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--rose);font-size:10px;letter-spacing:.24em;text-transform:uppercase;font-weight:700}.eyebrow:before,.eyebrow:after{content:"";width:35px;height:1px;background:#d9b7bd}.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-.035em}.script{font-family:'Parisienne','Brush Script MT',cursive;font-weight:400}.display{font-size:clamp(58px,8.7vw,112px);line-height:.83;color:#714b57;margin:22px 0 10px}.display em{font-style:normal;color:#bb7e8d}.subtitle{font-size:14px;line-height:1.9;color:var(--muted);max-width:460px;margin:20px auto 0}.ornament{display:flex;justify-content:center;align-items:center;gap:12px;color:#c795a3;margin:22px 0}.ornament:before,.ornament:after{content:"";width:48px;height:1px;background:#e4cbd0}.ornament span{font-size:17px}
-    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px;margin-top:22px}.hero-copy{text-align:center;padding:20px 10px 30px}.hero-photo-shell{position:relative;max-width:435px;margin:0 auto}.hero-photo-frame{padding:12px;background:rgba(255,255,255,.75);border:1px solid #ecd9dc;border-radius:220px 220px 20px 20px;box-shadow:var(--shadow);transform:rotate(1.5deg)}.hero-photo{width:100%;height:550px;object-fit:cover;object-position:center 30%;display:block;border-radius:210px 210px 12px 12px}.photo-caption{position:absolute;right:-22px;bottom:28px;background:#fffaf5;border:1px solid #ead7d6;padding:13px 19px;box-shadow:0 12px 32px #79545b1a;transform:rotate(-4deg);font:20px 'Parisienne',cursive;color:#9a6473}.side-flower{position:absolute;width:125px;opacity:.9;filter:drop-shadow(0 8px 12px #b68d9424)}.side-flower.one{left:-52px;top:58px;transform:rotate(-18deg)}.side-flower.two{right:-52px;bottom:86px;transform:rotate(18deg)}.micro-note{margin:23px auto 0;border-top:1px solid #ead8d9;border-bottom:1px solid #ead8d9;padding:12px 4px;max-width:350px;color:#9b8589;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
-    .btn{border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(120deg,#b9798a,#965d70);color:#fff;box-shadow:0 12px 25px #9e64721f;cursor:pointer;display:inline-flex;gap:12px;align-items:center;justify-content:center;transition:transform .25s,box-shadow .25s,filter .25s;text-decoration:none;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.btn:hover{transform:translateY(-3px);box-shadow:0 16px 30px #9e647238;filter:saturate(1.08)}.btn:active{transform:translateY(0)}.btn.secondary{background:rgba(255,255,255,.65);color:var(--rose-deep);border:1px solid #d9b6bf;box-shadow:none}.btn .arrow{font-size:17px;line-height:0}.hero-action{margin-top:25px}.reveal-note{display:none;max-width:485px;margin:27px auto 0;padding:25px 28px;border:1px solid #e9d1d6;background:rgba(255,255,255,.72);border-radius:4px 28px 4px 28px;box-shadow:0 14px 40px #8c566012;animation:letterReveal .85s cubic-bezier(.17,.67,.25,1) both}.reveal-note.show{display:block}@keyframes letterReveal{from{opacity:0;transform:translateY(16px) scale(.98);clip-path:inset(0 0 100% 0)}to{opacity:1;transform:none;clip-path:inset(0 0 0 0)}}.reveal-note p{font:24px/1.35 'Cormorant Garamond',Georgia,serif;color:#74515c;margin:0}.reveal-note small{display:block;margin-top:12px;color:#a2848c;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
-    .chapter-heading{text-align:center;margin:4px auto 35px}.chapter-heading h2{font-size:clamp(45px,6vw,74px);line-height:.95;margin:15px 0;color:#744e59}.chapter-heading p{margin:14px auto 0;max-width:560px;color:var(--muted);font-size:13px;line-height:1.8}
-    .letter-layout{display:grid;grid-template-columns:.7fr 1.3fr;gap:34px;align-items:center;max-width:990px;margin:0 auto}.letter-aside{position:relative;min-height:430px;display:flex;align-items:center;justify-content:center}.letter-aside img{width:100%;max-width:310px;height:420px;object-fit:cover;object-position:center 25%;border:9px solid #fff;box-shadow:var(--shadow);transform:rotate(-3deg)}.letter-stamp{position:absolute;bottom:28px;right:0;border-radius:50%;width:105px;height:105px;background:#f0dce1;border:1px solid #dcbcc5;color:#996575;display:grid;place-items:center;text-align:center;font:22px/1.05 'Parisienne',cursive;transform:rotate(9deg);box-shadow:0 9px 20px #87596818}.letter-card{background:rgba(255,255,255,.72);border:1px solid #ead7d8;box-shadow:var(--shadow);padding:clamp(25px,4vw,48px);position:relative}.letter-card:before{content:"";position:absolute;inset:8px;border:1px solid #f0e2e0;pointer-events:none}.letter-card .salutation{font:34px 'Parisienne',cursive;color:#ae7180;margin-bottom:12px}.letter-card p{font-size:13px;line-height:2.05;color:#705e61;margin:0 0 13px}.letter-card .signature{font:28px 'Parisienne',cursive;color:#a66a7b;text-align:right;margin:22px 0 0}
-    .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:36px 0 35px}.memory-card{background:rgba(255,255,255,.7);border:1px solid #ead9d9;padding:23px 22px;position:relative;min-height:178px}.memory-card .number{font:italic 32px 'Cormorant Garamond',serif;color:#cb9eaa}.memory-card h3{font:24px 'Cormorant Garamond',serif;font-weight:600;margin:5px 0 8px;color:#76515b}.memory-card p{font-size:12px;line-height:1.8;color:#887579;margin:0}.memory-card:after{content:"✿";position:absolute;right:17px;top:16px;color:#d4adb7;font-size:18px}
-    .gallery{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:95px;gap:14px}.photo-card{position:relative;margin:0;background:#fff;border:1px solid #e8d9d9;padding:8px 8px 35px;box-shadow:0 10px 28px #845f6414;transition:transform .35s,box-shadow .35s;overflow:hidden}.photo-card:hover{transform:translateY(-5px) rotate(0deg)!important;box-shadow:0 18px 35px #845f6425;z-index:2}.photo-card img{width:100%;height:100%;object-fit:cover;display:block}.photo-card figcaption{position:absolute;left:8px;right:8px;bottom:8px;text-align:center;font:20px 'Parisienne',cursive;color:#8e6370;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.photo-card.one{grid-column:span 4;grid-row:span 4;transform:rotate(-1.5deg)}.photo-card.two{grid-column:span 4;grid-row:span 3;transform:rotate(1.2deg)}.photo-card.three{grid-column:span 4;grid-row:span 4;transform:rotate(1.5deg)}.photo-card.four{grid-column:span 4;grid-row:span 3;transform:rotate(-1deg)}.photo-card.five{grid-column:span 4;grid-row:span 3;transform:rotate(1deg)}.photo-card.six{grid-column:span 4;grid-row:span 3;transform:rotate(-1.3deg)}.photo-card.seven{grid-column:span 4;grid-row:span 3;transform:rotate(.8deg)}.photo-card.tall img{object-position:center 25%}.gallery-note{text-align:center;font:22px 'Parisienne',cursive;color:#a97784;margin:26px 0 5px}
-    .final-card{max-width:870px;margin:0 auto;text-align:center;position:relative;padding:50px 36px 42px;background:rgba(255,255,255,.69);border:1px solid #e9d7d8;box-shadow:var(--shadow);overflow:hidden}.final-card:before,.final-card:after{content:"✿";position:absolute;font-size:140px;color:#f3e5e5;opacity:.7;line-height:1}.final-card:before{top:-38px;left:-26px;transform:rotate(-28deg)}.final-card:after{bottom:-45px;right:-17px;transform:rotate(28deg)}.final-card>*{position:relative;z-index:1}.final-card h2{font:clamp(48px,7vw,76px)/.95 'Cormorant Garamond',serif;color:#79515e;margin:13px 0}.final-card p{max-width:580px;margin:17px auto;color:#7e696e;font-size:13px;line-height:2}.boss-line{display:inline-block;margin:9px auto 23px;padding:12px 20px;border-radius:999px;background:#f4e6e9;color:#9a6474;font:23px 'Parisienne',cursive;transform:rotate(-1deg)}.closing-sign{font:29px 'Parisienne',cursive;color:#af7182;margin:22px 0 25px}
-    .nav-row{display:flex;justify-content:center;gap:12px;align-items:center;margin:38px auto 0}.nav-row .btn{min-width:175px}.back-link{border:0;background:none;color:#a2838b;font-size:11px;cursor:pointer;padding:10px 16px}
-    .audio-dock{position:fixed;z-index:20;right:22px;bottom:18px;display:flex;align-items:center;gap:10px;padding:9px 12px 9px 9px;background:rgba(255,250,247,.92);border:1px solid #e6d2d6;box-shadow:0 10px 28px #8056611a;border-radius:999px;backdrop-filter:blur(16px)}.audio-toggle{width:37px;height:37px;border-radius:50%;border:0;background:#b77a8a;color:white;display:grid;place-items:center;cursor:pointer}.audio-meta{font-size:10px;color:#8b7078;letter-spacing:.07em}.audio-meta strong{display:block;font-size:11px;color:#76545e;font-weight:600}.volume{width:65px;accent-color:#b77a8a;height:4px}
-    .footer{text-align:center;color:#a58d91;font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin:36px auto 0}.footer span{color:#c58b9b}
-    .petal{position:fixed;top:-30px;z-index:10;pointer-events:none;color:#d7a0af;opacity:.55;animation:fall linear infinite;font-size:17px}@keyframes fall{0%{transform:translate3d(0,-5vh,0) rotate(0deg);opacity:0}12%{opacity:.6}90%{opacity:.45}100%{transform:translate3d(90px,110vh,0) rotate(320deg);opacity:0}}
-    .flower-svg{width:100%;height:auto}.mobile-photo-note{display:none}
-    @media(max-width:760px){.topbar{width:calc(100% - 30px);padding:17px 0}.brand-text{font-size:18px}.progress-wrap{font-size:9px}.chapter{padding:20px 17px 112px}.hero-grid{grid-template-columns:1fr;gap:18px;margin-top:0}.hero-copy{padding:14px 0 0;order:1}.hero-photo-shell{order:2;max-width:310px}.hero-photo{height:390px}.display{font-size:clamp(58px,15vw,82px)}.subtitle{font-size:13px}.side-flower{width:88px}.side-flower.one{left:-30px;top:42px}.side-flower.two{right:-34px;bottom:65px}.letter-layout{grid-template-columns:1fr;gap:22px}.letter-aside{min-height:270px}.letter-aside img{height:290px;max-width:220px}.letter-stamp{right:calc(50% - 125px);bottom:5px;width:82px;height:82px;font-size:18px}.letter-card p{font-size:12px}.timeline{grid-template-columns:1fr;gap:10px}.memory-card{min-height:auto}.gallery{grid-template-columns:repeat(6,1fr);grid-auto-rows:70px;gap:9px}.photo-card{padding:5px 5px 28px}.photo-card figcaption{font-size:16px;left:5px;right:5px;bottom:5px}.photo-card.one{grid-column:span 3;grid-row:span 4}.photo-card.two{grid-column:span 3;grid-row:span 3}.photo-card.three{grid-column:span 3;grid-row:span 4}.photo-card.four{grid-column:span 3;grid-row:span 3}.photo-card.five{grid-column:span 3;grid-row:span 3}.photo-card.six{grid-column:span 3;grid-row:span 3}.photo-card.seven{grid-column:span 6;grid-row:span 3}.final-card{padding:43px 20px 32px}.final-card:before,.final-card:after{font-size:90px}.nav-row{flex-wrap:wrap;margin-top:28px}.nav-row .btn{min-width:0;flex:1}.audio-dock{right:12px;bottom:12px;gap:8px}.volume{width:48px}.footer{font-size:9px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+    :root {
+      --cream: #fffaf6;
+      --paper: #fffdfb;
+      --blush: #f5e5e8;
+      --rose: #b9798b;
+      --rose-dark: #875466;
+      --wine: #674653;
+      --sage: #8d9e86;
+      --gold: #c5a16d;
+      --ink: #55464a;
+      --muted: #907d81;
+      --line: #ead9dc;
+      --shadow: 0 20px 60px rgba(112, 71, 84, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      overflow-x: hidden;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid #c58b9d;
+      outline-offset: 4px;
+    }
+
+    .background {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse at 5% 10%, rgba(239, 198, 210, 0.42), transparent 28%),
+        radial-gradient(ellipse at 95% 85%, rgba(215, 227, 207, 0.42), transparent 30%),
+        linear-gradient(135deg, #fffaf6, #fbf2ef 55%, #fffaf6);
+    }
+
+    .grain {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: 0.12;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.15'/%3E%3C/svg%3E");
+    }
+
+    .serif {
+      font-family: "Cormorant Garamond", Georgia, serif;
+    }
+
+    .script {
+      font-family: "Parisienne", cursive;
+    }
+
+    /* HEADER */
+
+    .topbar {
+      width: min(1160px, calc(100% - 44px));
+      margin: auto;
+      padding: 22px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: var(--wine);
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      border: 1px solid #dcbcc4;
+      border-radius: 50%;
+      color: var(--rose-dark);
+      font: italic 25px "Cormorant Garamond", serif;
+    }
+
+    .brand-name {
+      font: 21px "Cormorant Garamond", serif;
+      letter-spacing: 0.04em;
+    }
+
+    .brand-name small {
+      display: block;
+      margin-top: 2px;
+      color: #a38b90;
+      font: 9px "DM Sans", sans-serif;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .progress {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #a38b90;
+      font-size: 10px;
+      letter-spacing: 0.14em;
+    }
+
+    .dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .dots span {
+      width: 7px;
+      height: 7px;
+      border-radius: 20px;
+      background: #e7d2d7;
+      transition: 0.3s;
+    }
+
+    .dots span.active {
+      width: 23px;
+      background: var(--rose);
+    }
+
+    /* CHAPTERS */
+
+    .chapter {
+      display: none;
+      min-height: calc(100vh - 85px);
+      padding: 35px 22px 100px;
+      animation: fadeIn 0.65s ease both;
+    }
+
+    .chapter.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .container {
+      width: min(1080px, 100%);
+      margin: auto;
+    }
+
+    .eyebrow {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      color: var(--rose);
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.23em;
+      text-align: center;
+    }
+
+    .eyebrow::before,
+    .eyebrow::after {
+      content: "";
+      width: 32px;
+      height: 1px;
+      background: #dcbcc4;
+    }
+
+    .ornament {
+      margin: 22px 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 13px;
+      color: #c28b9a;
+    }
+
+    .ornament::before,
+    .ornament::after {
+      content: "";
+      width: 45px;
+      height: 1px;
+      background: #e6cdd3;
+    }
+
+    .ornament span {
+      font-size: 19px;
+    }
+
+    /* BUTTONS */
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      padding: 15px 25px;
+      border: 0;
+      border-radius: 40px;
+      background: linear-gradient(120deg, #bd8190, #965f72);
+      color: white;
+      box-shadow: 0 12px 28px rgba(143, 86, 105, 0.18);
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: 0.25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 17px 32px rgba(143, 86, 105, 0.25);
+    }
+
+    .btn.secondary {
+      background: rgba(255, 255, 255, 0.8);
+      color: var(--rose-dark);
+      border: 1px solid #ddbdc5;
+      box-shadow: none;
+    }
+
+    .btn:disabled {
+      opacity: 0.7;
+      cursor: default;
+      transform: none;
+    }
+
+    .arrow {
+      font-size: 17px;
+    }
+
+    .nav-row {
+      margin: 35px auto 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .back-btn {
+      padding: 12px 16px;
+      border: 0;
+      background: transparent;
+      color: #987e86;
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    /* CHAPTER ONE: WELCOME */
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      align-items: center;
+      gap: 50px;
+      margin-top: 25px;
+    }
+
+    .hero-copy {
+      text-align: center;
+      padding: 20px 5px;
+    }
+
+    .hero-title {
+      margin: 22px 0 12px;
+      color: #704b59;
+      font-size: clamp(58px, 8.5vw, 105px);
+      line-height: 0.86;
+      font-weight: 500;
+      letter-spacing: -0.04em;
+    }
+
+    .hero-title em {
+      color: #b7798b;
+      font-style: normal;
+    }
+
+    .hero-name {
+      margin: 5px 0;
+      color: #a76e7e;
+      font-size: clamp(37px, 5vw, 54px);
+    }
+
+    .hero-description {
+      max-width: 450px;
+      margin: 22px auto;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .micro-note {
+      max-width: 340px;
+      margin: 25px auto 0;
+      padding: 13px 5px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      color: #9c858c;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .hero-action {
+      margin-top: 25px;
+    }
+
+    .hero-photo-wrap {
+      position: relative;
+      width: min(420px, 100%);
+      margin: auto;
+    }
+
+    .hero-photo-frame {
+      padding: 12px;
+      border: 1px solid #ead6dc;
+      border-radius: 220px 220px 22px 22px;
+      background: rgba(255, 255, 255, 0.8);
+      box-shadow: var(--shadow);
+      transform: rotate(1deg);
+    }
+
+    .hero-photo {
+      display: block;
+      width: 100%;
+      height: 540px;
+      object-fit: cover;
+      object-position: center 28%;
+      border-radius: 210px 210px 15px 15px;
+    }
+
+    .photo-tag {
+      position: absolute;
+      right: -20px;
+      bottom: 30px;
+      padding: 13px 20px;
+      border: 1px solid #ead5da;
+      background: #fffaf6;
+      color: #9c6677;
+      font: 22px "Parisienne", cursive;
+      box-shadow: 0 10px 28px rgba(110, 67, 80, 0.12);
+      transform: rotate(-4deg);
+    }
+
+    .flower-decoration {
+      position: absolute;
+      color: #d7aab5;
+      font-size: 82px;
+      pointer-events: none;
+      opacity: 0.8;
+    }
+
+    .flower-decoration.one {
+      top: 35px;
+      left: -43px;
+      transform: rotate(-20deg);
+    }
+
+    .flower-decoration.two {
+      right: -42px;
+      bottom: 100px;
+      color: #e3c0c7;
+      transform: rotate(20deg);
+    }
+
+    .reveal-note {
+      display: none;
+      max-width: 450px;
+      margin: 25px auto 0;
+      padding: 24px;
+      border: 1px solid #ead3d9;
+      border-radius: 5px 24px 5px 24px;
+      background: rgba(255, 255, 255, 0.8);
+      box-shadow: 0 12px 30px rgba(110, 67, 80, 0.08);
+      animation: reveal 0.6s ease both;
+    }
+
+    .reveal-note.show {
+      display: block;
+    }
+
+    @keyframes reveal {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .reveal-note p {
+      margin: 0;
+      color: #795764;
+      font: 25px/1.4 "Cormorant Garamond", serif;
+    }
+
+    .reveal-note small {
+      display: block;
+      margin-top: 13px;
+      color: #a38a91;
+      font-size: 9px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    /* CHAPTER HEADINGS */
+
+    .section-heading {
+      margin: 0 auto 35px;
+      text-align: center;
+    }
+
+    .section-heading h2 {
+      margin: 16px 0 10px;
+      color: #74505d;
+      font-size: clamp(43px, 6vw, 74px);
+      line-height: 0.95;
+      font-weight: 500;
+    }
+
+    .section-heading p {
+      max-width: 570px;
+      margin: 14px auto 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.85;
+    }
+
+    /* CHAPTER TWO: LETTER */
+
+    .letter-layout {
+      display: grid;
+      grid-template-columns: 0.72fr 1.28fr;
+      align-items: center;
+      gap: 35px;
+      max-width: 990px;
+      margin: auto;
+    }
+
+    .letter-photo-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 420px;
+    }
+
+    .letter-photo {
+      width: 100%;
+      max-width: 300px;
+      height: 405px;
+      padding: 9px;
+      border: 1px solid #eadbdc;
+      background: white;
+      box-shadow: var(--shadow);
+      object-fit: cover;
+      object-position: center 25%;
+      transform: rotate(-2deg);
+    }
+
+    .photo-stamp {
+      position: absolute;
+      right: 0;
+      bottom: 25px;
+      width: 100px;
+      height: 100px;
+      display: grid;
+      place-items: center;
+      border: 1px solid #dcb9c2;
+      border-radius: 50%;
+      background: #f2dfe4;
+      color: #946274;
+      text-align: center;
+      font: 22px/1.05 "Parisienne", cursive;
+      transform: rotate(8deg);
+    }
+
+    .letter-card {
+      position: relative;
+      padding: clamp(25px, 4vw, 45px);
+      border: 1px solid #ead7dc;
+      background: rgba(255, 255, 255, 0.78);
+      box-shadow: var(--shadow);
+    }
+
+    .letter-card::before {
+      position: absolute;
+      content: "";
+      inset: 8px;
+      border: 1px solid #f0e4e5;
+      pointer-events: none;
+    }
+
+    .letter-card > * {
+      position: relative;
+    }
+
+    .salutation {
+      margin-bottom: 14px;
+      color: #a96e7e;
+      font: 34px "Parisienne", cursive;
+    }
+
+    .letter-card p {
+      margin: 0 0 15px;
+      color: #746166;
+      font-size: 12px;
+      line-height: 2;
+    }
+
+    .letter-signature {
+      margin-top: 22px;
+      color: #a86d7e;
+      text-align: right;
+      font: 28px "Parisienne", cursive;
+    }
+
+    .funny-note {
+      margin-top: 24px;
+      padding: 18px 20px;
+      border-left: 3px solid #c18b9a;
+      background: #fbf0f1;
+    }
+
+    .funny-note h3 {
+      margin: 0 0 8px;
+      color: #895b6b;
+      font: 25px "Cormorant Garamond", serif;
+    }
+
+    .funny-note p {
+      margin: 0;
+    }
+
+    /* CHAPTER THREE: MEMORIES */
+
+    .memory-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin: 35px 0;
+    }
+
+    .memory-card {
+      position: relative;
+      min-height: 175px;
+      padding: 22px;
+      border: 1px solid #ead9dc;
+      background: rgba(255, 255, 255, 0.78);
+      transition: 0.25s ease;
+    }
+
+    .memory-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 26px rgba(112, 71, 84, 0.09);
+    }
+
+    .memory-number {
+      color: #c99eaa;
+      font: italic 32px "Cormorant Garamond", serif;
+    }
+
+    .memory-card h3 {
+      margin: 8px 0;
+      color: #785260;
+      font: 25px "Cormorant Garamond", serif;
+    }
+
+    .memory-card p {
+      margin: 0;
+      color: #89767b;
+      font-size: 11px;
+      line-height: 1.85;
+    }
+
+    .memory-card .little-flower {
+      position: absolute;
+      top: 14px;
+      right: 17px;
+      color: #d3a8b3;
+      font-size: 19px;
+    }
+
+    .pappa-card {
+      border-color: #dfc2ca;
+      background: linear-gradient(145deg, #fffaf8, #f9ecef);
+    }
+
+    .pappa-card h3 {
+      color: #9b6475;
+    }
+
+    /* PHOTO GALLERY */
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      grid-auto-rows: 85px;
+      gap: 13px;
+      margin-top: 35px;
+    }
+
+    .gallery-item {
+      position: relative;
+      margin: 0;
+      padding: 8px 8px 34px;
+      border: 1px solid #e8d9dc;
+      background: white;
+      box-shadow: 0 9px 25px rgba(112, 71, 84, 0.1);
+      transition: 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      z-index: 2;
+      transform: translateY(-5px) rotate(0deg) !important;
+      box-shadow: 0 16px 35px rgba(112, 71, 84, 0.17);
+    }
+
+    .gallery-item img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .gallery-item figcaption {
+      position: absolute;
+      right: 7px;
+      bottom: 6px;
+      left: 7px;
+      overflow: hidden;
+      color: #916677;
+      text-align: center;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font: 19px "Parisienne", cursive;
+    }
+
+    .gallery-item.one {
+      grid-column: span 4;
+      grid-row: span 4;
+      transform: rotate(-1.3deg);
+    }
+
+    .gallery-item.two {
+      grid-column: span 4;
+      grid-row: span 3;
+      transform: rotate(1deg);
+    }
+
+    .gallery-item.three {
+      grid-column: span 4;
+      grid-row: span 4;
+      transform: rotate(1.5deg);
+    }
+
+    .gallery-item.four {
+      grid-column: span 4;
+      grid-row: span 3;
+      transform: rotate(-1deg);
+    }
+
+    .gallery-item.five {
+      grid-column: span 4;
+      grid-row: span 3;
+      transform: rotate(1.1deg);
+    }
+
+    .gallery-item.six {
+      grid-column: span 4;
+      grid-row: span 3;
+      transform: rotate(-1.2deg);
+    }
+
+    .gallery-item.seven {
+      grid-column: span 4;
+      grid-row: span 3;
+      transform: rotate(0.7deg);
+    }
+
+    .gallery-note {
+      margin: 25px auto 5px;
+      color: #a77885;
+      text-align: center;
+      font: 22px "Parisienne", cursive;
+    }
+
+    /* CHAPTER FOUR: FINAL */
+
+    .final-card {
+      position: relative;
+      max-width: 850px;
+      margin: auto;
+      padding: 50px 35px 42px;
+      overflow: hidden;
+      border: 1px solid #ead7dc;
+      background: rgba(255, 255, 255, 0.78);
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .final-card::before,
+    .final-card::after {
+      position: absolute;
+      color: #f2e3e6;
+      font-size: 125px;
+      line-height: 1;
+      content: "✿";
+      opacity: 0.8;
+    }
+
+    .final-card::before {
+      top: -35px;
+      left: -20px;
+      transform: rotate(-25deg);
+    }
+
+    .final-card::after {
+      right: -20px;
+      bottom: -40px;
+      transform: rotate(25deg);
+    }
+
+    .final-card > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .final-script {
+      color: #b67b8c;
+      font: 35px "Parisienne", cursive;
+    }
+
+    .final-title {
+      margin: 14px 0;
+      color: #76505e;
+      font: 500 clamp(47px, 7vw, 75px)/0.95 "Cormorant Garamond", serif;
+    }
+
+    .final-title em {
+      color: #b77b8c;
+      font-style: italic;
+    }
+
+    .final-card p {
+      max-width: 590px;
+      margin: 18px auto;
+      color: #806d72;
+      font-size: 12px;
+      line-height: 2;
+    }
+
+    .boss-joke {
+      display: inline-block;
+      margin: 12px auto 20px;
+      padding: 12px 20px;
+      border-radius: 30px;
+      background: #f5e7ea;
+      color: #956475;
+      font: 23px "Parisienne", cursive;
+      transform: rotate(-1deg);
+    }
+
+    .final-signature {
+      margin: 24px 0;
+      color: #a66d7e;
+      font: 30px "Parisienne", cursive;
+    }
+
+    .footer {
+      margin: 38px auto 0;
+      color: #a48d92;
+      text-align: center;
+      font-size: 9px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    /* MUSIC PLAYER */
+
+    .music-dock {
+      position: fixed;
+      right: 18px;
+      bottom: 16px;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 12px 9px 9px;
+      border: 1px solid #e7d3d8;
+      border-radius: 40px;
+      background: rgba(255, 250, 247, 0.94);
+      box-shadow: 0 10px 28px rgba(112, 71, 84, 0.15);
+      backdrop-filter: blur(12px);
+    }
+
+    .music-toggle {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border: 0;
+      border-radius: 50%;
+      background: #b77a8b;
+      color: white;
+      cursor: pointer;
+    }
+
+    .music-text {
+      color: #927a81;
+      font-size: 9px;
+    }
+
+    .music-text strong {
+      display: block;
+      color: #765460;
+      font-size: 10px;
+    }
+
+    .volume {
+      width: 60px;
+      accent-color: #b77a8b;
+    }
+
+    /* FALLING FLOWERS */
+
+    .petal {
+      position: fixed;
+      top: -30px;
+      z-index: 10;
+      pointer-events: none;
+      color: #d5a0af;
+      opacity: 0.55;
+      animation: falling linear infinite;
+    }
+
+    @keyframes falling {
+      0% {
+        transform: translateY(-5vh) rotate(0);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.6;
+      }
+      100% {
+        transform: translate(70px, 110vh) rotate(310deg);
+        opacity: 0;
+      }
+    }
+
+    /* MOBILE RESPONSIVE */
+
+    @media (max-width: 760px) {
+      .topbar {
+        width: calc(100% - 28px);
+        padding: 16px 0;
+      }
+
+      .brand-name {
+        font-size: 18px;
+      }
+
+      .progress {
+        font-size: 9px;
+      }
+
+      .chapter {
+        padding: 22px 16px 105px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 5px;
+      }
+
+      .hero-copy {
+        order: 1;
+        padding: 12px 0 0;
+      }
+
+      .hero-photo-wrap {
+        order: 2;
+        width: min(310px, 90%);
+      }
+
+      .hero-photo {
+        height: 390px;
+      }
+
+      .hero-title {
+        font-size: clamp(59px, 15vw, 82px);
+      }
+
+      .hero-description {
+        font-size: 12px;
+      }
+
+      .flower-decoration {
+        font-size: 58px;
+      }
+
+      .flower-decoration.one {
+        left: -27px;
+      }
+
+      .flower-decoration.two {
+        right: -28px;
+      }
+
+      .letter-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .letter-photo-wrap {
+        min-height: 280px;
+      }
+
+      .letter-photo {
+        width: 220px;
+        height: 280px;
+      }
+
+      .photo-stamp {
+        right: calc(50% - 125px);
+        bottom: 4px;
+        width: 80px;
+        height: 80px;
+        font-size: 18px;
+      }
+
+      .letter-card {
+        padding: 25px 22px;
+      }
+
+      .letter-card p {
+        font-size: 11px;
+      }
+
+      .memory-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .memory-card {
+        min-height: auto;
+      }
+
+      .gallery {
+        grid-template-columns: repeat(6, 1fr);
+        grid-auto-rows: 65px;
+        gap: 9px;
+      }
+
+      .gallery-item {
+        padding: 5px 5px 27px;
+      }
+
+      .gallery-item figcaption {
+        right: 4px;
+        bottom: 4px;
+        left: 4px;
+        font-size: 16px;
+      }
+
+      .gallery-item.one,
+      .gallery-item.three {
+        grid-column: span 3;
+        grid-row: span 4;
+      }
+
+      .gallery-item.two,
+      .gallery-item.four,
+      .gallery-item.five,
+      .gallery-item.six {
+        grid-column: span 3;
+        grid-row: span 3;
+      }
+
+      .gallery-item.seven {
+        grid-column: span 6;
+        grid-row: span 3;
+      }
+
+      .final-card {
+        padding: 42px 20px 32px;
+      }
+
+      .final-card::before,
+      .final-card::after {
+        font-size: 85px;
+      }
+
+      .nav-row {
+        margin-top: 27px;
+      }
+
+      .nav-row .btn {
+        min-width: 0;
+      }
+
+      .music-dock {
+        right: 10px;
+        bottom: 10px;
+        gap: 7px;
+      }
+
+      .volume {
+        width: 45px;
+      }
+
+      .footer {
+        font-size: 8px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
   </style>
 </head>
+
 <body>
-  <div class="page-bg"></div><div class="grain"></div>
+
+  <div class="background"></div>
+  <div class="grain"></div>
+
+  <!-- HEADER -->
+
   <header class="topbar">
-    <a class="brand" href="#welcome" aria-label="A Garden of Memories home" onclick="goTo(0);return false"><span class="brand-mark">S</span><span class="brand-text">A Garden of Memories<small>for Sakshi · since 2008</small></span></a>
-    <div class="progress-wrap"><span id="progressText">01 / 04</span><span class="progress-dots" aria-label="Chapter progress"><span class="active"></span><span></span><span></span><span></span></span></div>
+    <a class="brand" href="#welcome" onclick="goTo(0); return false;">
+      <span class="brand-icon">S</span>
+      <span class="brand-name">
+        A Little Garden of Memories
+        <small>For Sakshi · Since 2008</small>
+      </span>
+    </a>
+
+    <div class="progress">
+      <span id="progressText">01 / 04</span>
+      <div class="dots">
+        <span class="active"></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
   </header>
 
   <main>
-    <section class="chapter active" id="welcome" aria-labelledby="welcome-title">
-      <div class="wrap hero-grid">
+
+    <!-- CHAPTER 1: WELCOME -->
+
+    <section class="chapter active" id="welcome">
+
+      <div class="container hero">
+
         <div class="hero-copy">
+
           <div class="eyebrow">A little birthday surprise</div>
-          <h1 class="serif display" id="welcome-title">A garden<br>of <em>memories</em></h1>
-          <div class="ornament"><span>✿</span></div>
-          <p class="script" style="font-size:clamp(35px,5vw,52px);color:#a66c7b;margin:0">For Sakshi</p>
-          <p class="subtitle">A small corner of the internet, filled with flowers, a few favourite moments, and a friendship that has been around since 2008.</p>
-          <div class="micro-note">Class 1 · 2008 · and all the years in between</div>
-          <div class="hero-action"><button class="btn" id="openSurprise"><span>Open your surprise</span><span class="arrow">✧</span></button></div>
-          <div class="reveal-note" id="revealNote" aria-live="polite">
-            <p>Happy Birthday, Sakshi! I hope today brings you as many smiles as you have given the people around you. 🌷</p>
-            <small>Made with friendship, memories &amp; a little bit of effort</small>
-            <div style="margin-top:19px"><button class="btn secondary" onclick="goTo(1)">Step inside <span class="arrow">→</span></button></div>
+
+          <h1 class="serif hero-title">
+            A little<br>
+            <em>chaos</em>,<br>
+            a lot of memories.
+          </h1>
+
+          <div class="ornament">
+            <span>✿</span>
           </div>
+
+          <div class="script hero-name">
+            For Sakshi
+          </div>
+
+          <p class="hero-description">
+            Some friendships come with beautiful memories.
+            Some come with endless conversations, random adventures
+            and jokes that make absolutely no sense to anyone else.
+            This little corner has a bit of all of that.
+          </p>
+
+          <div class="micro-note">
+            Class 1 · 2008 · Still making memories
+          </div>
+
+          <div class="hero-action">
+            <button class="btn" id="openSurprise">
+              Open your surprise <span class="arrow">✧</span>
+            </button>
+          </div>
+
+          <div class="reveal-note" id="revealNote">
+            <p>
+              Congratulations! You have unlocked the Sakshi
+              Friendship Archive. It contains old photos, funny
+              memories and one very questionable nickname. 😂
+            </p>
+
+            <small>
+              Warning: contains references to the Pappa incident.
+            </small>
+
+            <div style="margin-top: 20px;">
+              <button class="btn secondary" onclick="goTo(1)">
+                Let's begin <span class="arrow">→</span>
+              </button>
+            </div>
+          </div>
+
         </div>
-        <div class="hero-photo-shell">
-          <svg class="side-flower one" viewBox="0 0 160 160" aria-hidden="true"><g fill="#d89eac" opacity=".9"><ellipse cx="80" cy="38" rx="17" ry="29"/><ellipse cx="80" cy="122" rx="17" ry="29"/><ellipse cx="38" cy="80" rx="29" ry="17"/><ellipse cx="122" cy="80" rx="29" ry="17"/><ellipse cx="50" cy="50" rx="17" ry="29" transform="rotate(-45 50 50)"/><ellipse cx="110" cy="50" rx="17" ry="29" transform="rotate(45 110 50)"/><ellipse cx="50" cy="110" rx="17" ry="29" transform="rotate(45 50 110)"/><ellipse cx="110" cy="110" rx="17" ry="29" transform="rotate(-45 110 110)"/></g><circle cx="80" cy="80" r="19" fill="#d5ad6e"/></svg>
-          <svg class="side-flower two" viewBox="0 0 160 160" aria-hidden="true"><g fill="#e6c1c9"><ellipse cx="80" cy="38" rx="18" ry="31"/><ellipse cx="80" cy="122" rx="18" ry="31"/><ellipse cx="38" cy="80" rx="31" ry="18"/><ellipse cx="122" cy="80" rx="31" ry="18"/><ellipse cx="50" cy="50" rx="18" ry="31" transform="rotate(-45 50 50)"/><ellipse cx="110" cy="50" rx="18" ry="31" transform="rotate(45 110 50)"/><ellipse cx="50" cy="110" rx="18" ry="31" transform="rotate(45 50 110)"/><ellipse cx="110" cy="110" rx="18" ry="31" transform="rotate(-45 110 110)"/></g><circle cx="80" cy="80" r="18" fill="#d7b67d"/></svg>
-          <div class="hero-photo-frame"><img class="hero-photo" src="sakshi/assets/photos/sakshi-portrait-1.webp" alt="Sakshi smiling in a navy-blue outfit"></div>
-          <div class="photo-caption">A little sunshine ✿</div>
+
+        <div class="hero-photo-wrap">
+
+          <div class="flower-decoration one">✿</div>
+          <div class="flower-decoration two">❀</div>
+
+          <div class="hero-photo-frame">
+            <img
+              class="hero-photo"
+              src="sakshi/assets/photos/sakshi-portrait-1.webp"
+              alt="Sakshi smiling"
+            >
+          </div>
+
+          <div class="photo-tag">
+            Main character energy ✿
+          </div>
+
         </div>
+
       </div>
-      <div class="footer">Turn the page · <span>the flowers are waiting</span></div>
+
+      <div class="footer">
+        Made with friendship, flowers & a little effort
+      </div>
+
     </section>
 
-    <section class="chapter" id="letter" aria-labelledby="letter-title">
-      <div class="wrap">
-        <div class="chapter-heading"><div class="eyebrow">A few words, from me</div><h2 class="serif" id="letter-title">A letter for you</h2><p>Not a perfect speech. Just a few things I wanted you to know.</p></div>
+
+    <!-- CHAPTER 2: THE LETTER -->
+
+    <section class="chapter" id="letter">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">The unofficial Sakshi appreciation page</div>
+
+          <h2 class="serif">
+            Things worth<br>putting in writing
+          </h2>
+
+          <p>
+            A few observations collected over the years.
+            Some are serious. Some are just facts we cannot ignore.
+          </p>
+        </div>
+
         <div class="letter-layout">
-          <div class="letter-aside"><img src="sakshi/assets/photos/sakshi-portrait-2.webp" alt="Sakshi smiling in a navy-blue outfit"><div class="letter-stamp">with<br>good wishes</div></div>
+
+          <div class="letter-photo-wrap">
+
+            <img
+              class="letter-photo"
+              src="sakshi/assets/photos/sakshi-portrait-2.webp"
+              alt="Sakshi smiling"
+              loading="lazy"
+            >
+
+            <div class="photo-stamp">
+              A little<br>appreciation
+            </div>
+
+          </div>
+
           <article class="letter-card">
-            <div class="salutation">Hey Sakshi,</div>
-            <p>First of all, happiest birthday! Aplyala ekmekanna olakhun kiti varsha zali bagh — 2008 pasun, Class 1 pasun. Evdha time kasa nighun gela kalalach nahi. It's really nice that we still share this old connection.</p>
-            <p>Tujhyatli ek goshta mala khup avadte: tu friendships la importance detes. Tu lokanchi kalji ghetes, chotya-chotya goshti lakshat thevtes ani aaplya lokansathi genuinely efforts ghetes.</p>
-            <p>Ho, tu thodi emotional aahes ani kahi goshti manala lavun ghetes. Pan saglya goshti ekटine manaat thevu nakos. Dusryanchi kalji ghetes, tashich swatachihi kalji ghet ja. You deserve good days, peace of mind and people who understand you.</p>
-            <p>And honestly, tujhya sobat Pune madhye jo time spend kela, to kharach khup enjoy kela. Aplya gappa, ekatra firna ani te chotey-chotey moments — saglach khup chhan hota. I genuinely enjoyed your company, and I hope we make many more fun memories.</p>
-            <p>Bas, evdhach. Keep being your kind, caring and slightly overthinking self. Thoda chill pan raha! 😂</p>
-            <div class="signature">Your friend, Prajwal</div>
+
+            <div class="salutation">
+              Dear Miss Sakshi,
+            </div>
+
+            <p>
+              First, let's acknowledge something impressive.
+              We have known each other since Class 1.
+              That's a lot of years, a lot of changes and probably
+              enough school memories to embarrass both of us.
+              😂
+            </p>
+
+            <p>
+              One thing I genuinely appreciate about you is how
+              much importance you give to friendships.
+              You remember small things, check up on people
+              and make an effort for the ones you care about.
+              It says a lot about the kind of friend you are.
+            </p>
+
+            <p>
+              You also have a special talent for thinking about
+              one small thing from approximately 47 different
+              angles. Sometimes I feel your brain needs an
+              off switch. 😂 But seriously, don't be too hard
+              on yourself. Not everything needs to be figured
+              out immediately.
+            </p>
+
+            <p>
+              And then there are the Pune memories.
+              Random plans, exploring places, conversations
+              and all those little moments that made the time
+              genuinely enjoyable. You were good company,
+              and your navigator duties deserve an honourable
+              mention. We should definitely plan more trips.
+            </p>
+
+            <p>
+              Also, I hope you never lose that caring side of yours.
+              Just remember that you deserve the same kindness
+              and attention that you give to everyone else.
+            </p>
+
+            <div class="funny-note">
+              <h3>One important announcement 😂</h3>
+              <p>
+                The height difference is still there.
+                The authority difference is even bigger.
+                Somehow, you're still the boss.
+                I have accepted this arrangement.
+              </p>
+            </div>
+
+            <div class="letter-signature">
+              From your friend, Prajwal ✿
+            </div>
+
           </article>
+
         </div>
-        <div class="nav-row"><button class="back-link" onclick="goTo(0)">← Back</button><button class="btn" onclick="goTo(2)">Next: our memories <span class="arrow">→</span></button></div>
+
+        <div class="nav-row">
+          <button class="back-btn" onclick="goTo(0)">← Back</button>
+
+          <button class="btn" onclick="goTo(2)">
+            Open the memory album <span class="arrow">→</span>
+          </button>
+        </div>
+
       </div>
+
     </section>
 
-    <section class="chapter" id="memories" aria-labelledby="memories-title">
-      <div class="wrap">
-        <div class="chapter-heading"><div class="eyebrow">Little moments, big smiles</div><h2 class="serif" id="memories-title">Our memory lane</h2><p>Some moments don't need a big occasion. They become special simply because they happened with good people.</p></div>
-        <div class="timeline">
-          <article class="memory-card"><div class="number">01</div><h3>Since 2008</h3><p>Class 1 pasun olakh. So many years later, and still another birthday to wish you for. That's a pretty lovely little full circle.</p></article>
-          <article class="memory-card"><div class="number">02</div><h3>Pune days</h3><p>Tujhya sobat spend kelela time, gappa, ekatra firna — those simple moments were genuinely fun. More such plans, please!</p></article>
-          <article class="memory-card"><div class="number">03</div><h3>The navigator award</h3><p>Pune madhye routes babat tujhya confidence la full marks. And yes, the height jokes are never going out of fashion. 😂</p></article>
+
+    <!-- CHAPTER 3: MEMORIES -->
+
+    <section class="chapter" id="memories">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">The scrapbook section</div>
+
+          <h2 class="serif">
+            Receipts of a<br>good friendship
+          </h2>
+
+          <p>
+            Exhibit A: years of knowing each other.
+            Exhibit B: random adventures.
+            Exhibit C: evidence that we have developed
+            some very unusual inside jokes.
+          </p>
         </div>
-        <div class="gallery" aria-label="Sakshi and friends photo gallery">
-          <figure class="photo-card one tall"><img loading="lazy" src="sakshi/assets/photos/sakshi-portrait-1.webp" alt="Sakshi in a navy-blue traditional outfit"><figcaption>A favourite frame</figcaption></figure>
-          <figure class="photo-card two tall"><img loading="lazy" src="sakshi/assets/photos/sakshi-portrait-2.webp" alt="Sakshi smiling in her navy-blue outfit"><figcaption>That smile ✿</figcaption></figure>
-          <figure class="photo-card three tall"><img loading="lazy" src="sakshi/assets/photos/sakshi-portrait-3.webp" alt="Sakshi looking back and smiling"><figcaption>Little moments</figcaption></figure>
-          <figure class="photo-card four tall"><img loading="lazy" src="sakshi/assets/photos/together.webp" alt="Prajwal and Sakshi posing together"><figcaption>One for the album</figcaption></figure>
-          <figure class="photo-card five"><img loading="lazy" src="sakshi/assets/photos/friends-evening.webp" alt="A group of friends together in the evening"><figcaption>Good company</figcaption></figure>
-          <figure class="photo-card six"><img loading="lazy" src="sakshi/assets/photos/outing.webp" alt="Friends enjoying an outing in the water"><figcaption>Out and about</figcaption></figure>
-          <figure class="photo-card seven"><img loading="lazy" src="sakshi/assets/photos/group-selfie.webp" alt="A cheerful group selfie with friends"><figcaption>All the smiles</figcaption></figure>
+
+
+        <!-- MEMORY CARDS -->
+
+        <div class="memory-grid">
+
+          <article class="memory-card">
+            <span class="little-flower">✿</span>
+            <div class="memory-number">01</div>
+            <h3>The original connection</h3>
+            <p>
+              Class 1, 2008. Back then we had school bags,
+              homework and little idea of what was ahead.
+              Now we have adult responsibilities and a
+              surprisingly long list of shared stories.
+            </p>
+          </article>
+
+          <article class="memory-card">
+            <span class="little-flower">✿</span>
+            <div class="memory-number">02</div>
+            <h3>Pune field notes</h3>
+            <p>
+              Exploring places, long conversations and
+              random plans. Good company makes even an
+              ordinary day memorable. Pune definitely
+              gave us a few stories worth keeping.
+            </p>
+          </article>
+
+          <article class="memory-card pappa-card">
+            <span class="little-flower">😂</span>
+            <div class="memory-number">03</div>
+            <h3>The Pappa incident</h3>
+            <p>
+              It all started with my misunderstanding.
+              The moment I realised what had happened,
+              I honestly felt a little embarrassed.
+              But somehow that awkward moment turned
+              into a nickname that refused to disappear.
+            </p>
+          </article>
+
         </div>
-        <p class="gallery-note">A few snapshots from a much bigger story…</p>
-        <div class="nav-row"><button class="back-link" onclick="goTo(1)">← Back</button><button class="btn" onclick="goTo(3)">One last thing <span class="arrow">→</span></button></div>
+
+
+        <!-- PAPPA INSIDE JOKE FEATURE -->
+
+        <div class="letter-card" style="max-width: 850px; margin: 0 auto 35px;">
+
+          <div class="salutation">
+            Case file: The Pappa situation 😂
+          </div>
+
+          <p>
+            Let's be honest, the beginning was a little awkward.
+            It was one of those moments when you say something,
+            realise you've misunderstood the whole situation,
+            and immediately wish you could rewind time.
+          </p>
+
+          <p>
+            But then, instead of disappearing into history,
+            the whole thing became a running joke.
+            And now you call me "Pappa" like it has always
+            been my official name.
+          </p>
+
+          <p>
+            Sometimes I genuinely don't even know why I smile
+            when you call me that. Maybe because I remember
+            how embarrassed I felt at first, or maybe because
+            it's just become one of those silly things that
+            makes our conversations funnier.
+          </p>
+
+          <p>
+            Anyway, I would like to officially confirm that
+            this nickname was not part of my original life plan.
+            My misunderstanding started it, and now apparently
+            I have to live with it. 😂
+          </p>
+
+          <div class="letter-signature">
+            Case status: Still not resolved.
+          </div>
+
+        </div>
+
+
+        <!-- PHOTO GALLERY -->
+
+        <div class="section-heading" style="margin-top: 55px;">
+          <div class="eyebrow">A few captured moments</div>
+
+          <h2 class="serif">
+            The photo album
+          </h2>
+
+          <p>
+            A few pictures for the collection.
+            No need for a special occasion — good memories
+            deserve a place of their own.
+          </p>
+        </div>
+
+
+        <div class="gallery">
+
+          <figure class="gallery-item one">
+            <img
+              src="sakshi/assets/photos/sakshi-portrait-1.webp"
+              alt="Sakshi in a navy blue outfit"
+              loading="lazy"
+            >
+            <figcaption>Picture-perfect moment</figcaption>
+          </figure>
+
+          <figure class="gallery-item two">
+            <img
+              src="sakshi/assets/photos/sakshi-portrait-2.webp"
+              alt="Sakshi smiling"
+              loading="lazy"
+            >
+            <figcaption>Smile, captured ✿</figcaption>
+          </figure>
+
+          <figure class="gallery-item three">
+            <img
+              src="sakshi/assets/photos/sakshi-portrait-3.webp"
+              alt="Sakshi looking back and smiling"
+              loading="lazy"
+            >
+            <figcaption>A lovely frame</figcaption>
+          </figure>
+
+          <figure class="gallery-item four">
+            <img
+              src="sakshi/assets/photos/together.webp"
+              alt="Prajwal and Sakshi together"
+              loading="lazy"
+            >
+            <figcaption>One for the album</figcaption>
+          </figure>
+
+          <figure class="gallery-item five">
+            <img
+              src="sakshi/assets/photos/friends-evening.webp"
+              alt="Friends together in the evening"
+              loading="lazy"
+            >
+            <figcaption>The usual suspects</figcaption>
+          </figure>
+
+          <figure class="gallery-item six">
+            <img
+              src="sakshi/assets/photos/outing.webp"
+              alt="Friends enjoying an outing"
+              loading="lazy"
+            >
+            <figcaption>Outing evidence</figcaption>
+          </figure>
+
+          <figure class="gallery-item seven">
+            <img
+              src="sakshi/assets/photos/group-selfie.webp"
+              alt="A group selfie with friends"
+              loading="lazy"
+            >
+            <figcaption>Team photo energy</figcaption>
+          </figure>
+
+        </div>
+
+        <p class="gallery-note">
+          More memories to be added… hopefully very soon.
+        </p>
+
+
+        <div class="nav-row">
+          <button class="back-btn" onclick="goTo(1)">← Back</button>
+
+          <button class="btn" onclick="goTo(3)">
+            One last thing <span class="arrow">→</span>
+          </button>
+        </div>
+
       </div>
+
     </section>
 
-    <section class="chapter" id="final" aria-labelledby="final-title">
-      <div class="wrap">
-        <div class="chapter-heading"><div class="eyebrow">Before you go</div><h2 class="serif" id="final-title">A little wish for you</h2><p>One more thing, because a birthday deserves a proper ending.</p></div>
+
+    <!-- CHAPTER 4: FINAL WISH -->
+
+    <section class="chapter" id="final">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">The birthday checklist</div>
+
+          <h2 class="serif">
+            Your next trip<br>around the sun
+          </h2>
+
+          <p>
+            A few completely official instructions
+            for the year ahead.
+          </p>
+        </div>
+
+
         <div class="final-card">
-          <div class="script" style="font-size:35px;color:#b77b8a">Dear Sakshi</div>
-          <h2>Keep blooming,<br><em style="color:#b77b8a;font-style:italic">keep smiling.</em></h2>
-          <p>I hope this year brings you lots of happiness, good health, new places to explore, silly laughter and people who make you feel appreciated. Tujhya saglya wishes purna hovyat, and please remember to be kind to yourself too.</p>
-          <div class="boss-line">Height ne ajunhi majhyapeksha short aahes… but boss matra tuच! 😂</div>
-          <p>Jokes apart, I'm genuinely glad ki tu majhi friend aahes. Have the happiest birthday, and keep that lovely smile coming.</p>
-          <div class="closing-sign">— Prajwal ❤️</div>
-          <a class="btn" href="sakshi/video.html">Here's something for you <span class="arrow">✧</span></a>
+
+          <div class="final-script">
+            Birthday instructions for Sakshi
+          </div>
+
+          <h2 class="final-title">
+            More fun plans,<br>
+            <em>less overthinking.</em>
+          </h2>
+
+          <p>
+            This year, I hope you make time for all the things
+            that make you happy. Visit new places, take too
+            many pictures, laugh until your stomach hurts,
+            try things you've been postponing and celebrate
+            even the small wins.
+          </p>
+
+          <p>
+            I hope you meet good people, make beautiful memories
+            and have enough reasons to look forward to every
+            new day. And whenever things get a little difficult,
+            remember that one bad day doesn't define your whole
+            story.
+          </p>
+
+          <div class="boss-joke">
+            Still shorter than me. Still the boss. 😂
+          </div>
+
+          <p>
+            And finally, the Pappa nickname has officially
+            entered the friendship hall of fame.
+            I started it with one misunderstanding,
+            and now I have no idea how to retire from the role.
+            So congratulations to both of us, I guess. 😂
+          </p>
+
+          <p>
+            Have a wonderful birthday, Sakshi.
+            Keep being your wonderfully unpredictable self,
+            and don't forget to enjoy your own day.
+          </p>
+
+          <div class="final-signature">
+            — Prajwal, your long-time friend ✿
+          </div>
+
+          <a class="btn" href="sakshi/video.html">
+            Here's something for you <span class="arrow">✧</span>
+          </a>
+
         </div>
-        <div class="nav-row"><button class="back-link" onclick="goTo(2)">← Back to memories</button></div>
+
+        <div class="nav-row">
+          <button class="back-btn" onclick="goTo(2)">
+            ← Back to memories
+          </button>
+        </div>
+
       </div>
-      <div class="footer">Made with friendship, flowers &amp; a little effort <span>✿</span></div>
+
+      <div class="footer">
+        A little website · A lot of friendship · Since 2008
+      </div>
+
     </section>
+
   </main>
 
-  <div class="audio-dock" role="group" aria-label="Background music controls">
-    <button class="audio-toggle" id="musicToggle" aria-label="Play background music" title="Play background music">▶</button>
-    <div class="audio-meta"><strong id="musicLabel">A soft little soundtrack</strong><span id="musicStatus">Music is paused</span></div>
-    <input class="volume" id="volume" type="range" min="0" max="1" step="0.05" value="0.13" aria-label="Music volume">
+
+  <!-- BACKGROUND MUSIC -->
+
+  <div class="music-dock">
+
+    <button
+      class="music-toggle"
+      id="musicToggle"
+      aria-label="Play background music"
+      title="Play background music"
+    >
+      ▶
+    </button>
+
+    <div class="music-text">
+      <strong>A soft little soundtrack</strong>
+      <span id="musicStatus">Music is paused</span>
+    </div>
+
+    <input
+      class="volume"
+      id="volume"
+      type="range"
+      min="0"
+      max="1"
+      step="0.05"
+      value="0.13"
+      aria-label="Music volume"
+    >
+
   </div>
-  <audio id="bgMusic" src="sakshi/assets/audio/soft-piano.mp3" preload="none" loop></audio>
+
+  <audio
+    id="bgMusic"
+    src="sakshi/assets/audio/soft-piano.mp3"
+    preload="none"
+    loop
+  ></audio>
+
+
+  <!-- JAVASCRIPT -->
+
   <script>
-    const chapters=[...document.querySelectorAll('.chapter')];
-    const dots=[...document.querySelectorAll('.progress-dots span')];
-    let current=0;
-    function goTo(i){current=Math.max(0,Math.min(3,i));chapters.forEach((el,n)=>el.classList.toggle('active',n===current));dots.forEach((d,n)=>d.classList.toggle('active',n===current));document.getElementById('progressText').textContent=`0${current+1} / 04`;window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});history.replaceState(null,'','#'+chapters[current].id);}
-    document.getElementById('openSurprise').addEventListener('click',()=>{const note=document.getElementById('revealNote');note.classList.add('show');document.getElementById('openSurprise').textContent='Your surprise is open ✿';document.getElementById('openSurprise').disabled=true;note.scrollIntoView({behavior:'smooth',block:'nearest'});});
-    const audio=document.getElementById('bgMusic'),toggle=document.getElementById('musicToggle'),status=document.getElementById('musicStatus'),volume=document.getElementById('volume');audio.volume=Number(volume.value);
-    toggle.addEventListener('click',async()=>{if(audio.paused){try{await audio.play();toggle.textContent='Ⅱ';toggle.setAttribute('aria-label','Pause background music');status.textContent='Now playing softly';}catch(e){status.textContent='Tap again to play';}}else{audio.pause();toggle.textContent='▶';toggle.setAttribute('aria-label','Play background music');status.textContent='Music is paused';}});
-    volume.addEventListener('input',()=>audio.volume=Number(volume.value));audio.addEventListener('ended',()=>{toggle.textContent='▶';status.textContent='Music is paused';});
-    if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const symbols=['✿','❀','✧'];for(let i=0;i<11;i++){const p=document.createElement('span');p.className='petal';p.textContent=symbols[i%symbols.length];p.style.left=(Math.random()*100)+'vw';p.style.animationDuration=(13+Math.random()*15)+'s';p.style.animationDelay=(-Math.random()*22)+'s';p.style.fontSize=(11+Math.random()*11)+'px';document.body.appendChild(p);}}
-    if(location.hash){const n=chapters.findIndex(c=>('#'+c.id)===location.hash);if(n>=0)goTo(n);}
+    const chapters = Array.from(
+      document.querySelectorAll(".chapter")
+    );
+
+    const dots = Array.from(
+      document.querySelectorAll(".dots span")
+    );
+
+    const progressText = document.getElementById("progressText");
+
+    let currentChapter = 0;
+
+    function goTo(index) {
+      currentChapter = Math.max(
+        0,
+        Math.min(chapters.length - 1, index)
+      );
+
+      chapters.forEach((chapter, i) => {
+        chapter.classList.toggle(
+          "active",
+          i === currentChapter
+        );
+      });
+
+      dots.forEach((dot, i) => {
+        dot.classList.toggle(
+          "active",
+          i === currentChapter
+        );
+      });
+
+      progressText.textContent =
+        "0" + (currentChapter + 1) + " / 04";
+
+      const currentId = chapters[currentChapter].id;
+
+      history.replaceState(
+        null,
+        "",
+        "#" + currentId
+      );
+
+      window.scrollTo({
+        top: 0,
+        behavior: window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
+        ).matches ? "auto" : "smooth"
+      });
+    }
+
+
+    // OPEN THE SURPRISE
+
+    const openButton = document.getElementById("openSurprise");
+    const revealNote = document.getElementById("revealNote");
+
+    openButton.addEventListener("click", () => {
+      revealNote.classList.add("show");
+
+      openButton.textContent = "Your surprise is open ✿";
+      openButton.disabled = true;
+
+      revealNote.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+      });
+    });
+
+
+    // BACKGROUND MUSIC
+
+    const audio = document.getElementById("bgMusic");
+    const musicToggle = document.getElementById("musicToggle");
+    const musicStatus = document.getElementById("musicStatus");
+    const volume = document.getElementById("volume");
+
+    audio.volume = Number(volume.value);
+
+    musicToggle.addEventListener("click", async () => {
+
+      if (audio.paused) {
+
+        try {
+          await audio.play();
+
+          musicToggle.textContent = "Ⅱ";
+          musicToggle.setAttribute(
+            "aria-label",
+            "Pause background music"
+          );
+
+          musicStatus.textContent = "Now playing softly";
+
+        } catch (error) {
+
+          musicStatus.textContent =
+            "Please tap again to play";
+
+        }
+
+      } else {
+
+        audio.pause();
+
+        musicToggle.textContent = "▶";
+        musicToggle.setAttribute(
+          "aria-label",
+          "Play background music"
+        );
+
+        musicStatus.textContent = "Music is paused";
+      }
+
+    });
+
+    volume.addEventListener("input", () => {
+      audio.volume = Number(volume.value);
+    });
+
+
+    // FALLING FLOWERS
+
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (!reduceMotion) {
+
+      const symbols = ["✿", "❀", "✧"];
+
+      for (let i = 0; i < 13; i++) {
+
+        const petal = document.createElement("span");
+
+        petal.className = "petal";
+        petal.textContent = symbols[i % symbols.length];
+
+        petal.style.left =
+          (Math.random() * 100) + "vw";
+
+        petal.style.animationDuration =
+          (14 + Math.random() * 15) + "s";
+
+        petal.style.animationDelay =
+          (-Math.random() * 20) + "s";
+
+        petal.style.fontSize =
+          (12 + Math.random() * 10) + "px";
+
+        document.body.appendChild(petal);
+      }
+    }
+
+
+    // OPEN A CHAPTER FROM ITS URL HASH
+
+    if (window.location.hash) {
+
+      const requestedChapter = chapters.findIndex(
+        chapter =>
+          "#" + chapter.id === window.location.hash
+      );
+
+      if (requestedChapter >= 0) {
+        goTo(requestedChapter);
+      }
+
+    }
+
   </script>
+
 </body>
 </html>
